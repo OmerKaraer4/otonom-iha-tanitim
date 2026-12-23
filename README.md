@@ -6,9 +6,9 @@ ArduPilot tabanlı dört motorlu dron için ROS 2 görev yazılımı: verilen ko
 
 > **Durum:** Bütün sonuçlar **simülasyondan** (Gazebo 11 + ArduPilot SITL). Gerçek dronda henüz uçurulmadı; sıradaki aşama bu.
 
-[![Tanıtım videosu](docs/onizleme.webp)](docs/tanitim.mp4)
+https://github.com/user-attachments/assets/62bc1601-c6bb-46cd-b127-f53e8e48ab0b
 
-▶ [Tanıtım videosu](docs/tanitim.mp4)
+[Videoyu 1080p indir](docs/tanitim.mp4)
 
 > **Kaynak kod:** Bu depo yalnızca tanıtım içindir, kod içermez. İş başvurusu veya teknik inceleme için kodu görmek isterseniz GitHub profilimden bana ulaşabilirsiniz.
 

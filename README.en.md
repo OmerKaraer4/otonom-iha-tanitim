@@ -6,9 +6,9 @@ ROS 2 mission software for an ArduPilot quadcopter. It flies to a given coordina
 
 > **Status:** every result here comes from **simulation** (Gazebo 11 + ArduPilot SITL). It has not flown on real hardware yet; that is the next step.
 
-[![Demo video](docs/onizleme.webp)](docs/tanitim.mp4)
+https://github.com/user-attachments/assets/62bc1601-c6bb-46cd-b127-f53e8e48ab0b
 
-▶ [Demo video](docs/tanitim.mp4) (Turkish captions with English subtitles)
+Turkish captions with English subtitles · [Download in 1080p](docs/tanitim.mp4)
 
 > **Source code:** this repository is a showcase and contains no code. If you would like to see the code for a job application or technical review, please contact me through my GitHub profile.
 
