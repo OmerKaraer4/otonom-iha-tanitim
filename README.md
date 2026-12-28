@@ -24,6 +24,28 @@ https://github.com/user-attachments/assets/62bc1601-c6bb-46cd-b127-f53e8e48ab0b
 | **Manuel devir** | RC kumanda her zaman önceliklidir. Otonoma dönünce "nereye gidelim?" diye sorar. |
 | **Kayıt** | Video, konum etiketli fotoğraf, HTML rapor, Google Earth izi (KML), CSV. |
 
+## Sıradaki aşama: gövde
+
+![Gövde tasarımı](docs/govde.png)
+
+Yazılım simülasyonda çalışıyor, sıradaki hedef onu kendi gövdesinde uçurmak. Gövde dört pervaneyle havada duruyor; kanat ve V kuyruk biçimin parçası, taşımaya katkısı yok.
+
+![Ölçüler](docs/govde-olculer.png)
+
+| | |
+|---|---|
+| **Kanat açıklığı** | 1 m, dış kanatlar sökülebiliyor |
+| **Gövde** | 25 parça 3B baskı (PETG), içinde karbon borular |
+| **İtki** | 4 × 3508 700KV motor, 12 inç pervane |
+| **Uçuş kontrolcüsü** | Pixhawk 6C, ArduCopter |
+| **Hesaplanan ağırlık** | yaklaşık 2,8 kg |
+
+![Parçalar](docs/govde-parcalar.png)
+
+> Görseller 3B modeldendir, ölçüler mm. Gövde henüz üretilmedi; ağırlık hesapla bulundu, tartılmadı.
+
+**Yol haritası:** motor yuvası ve ayak için deneme baskısı → motor bağlantısı ve kablo geçişlerinin güçlendirilmesi → pervanesiz masaüstü testi → dış kanatlar takılmadan ilk uçuş.
+
 ## Sistem mimarisi
 
 ![Sistem mimarisi](docs/mimari.png)

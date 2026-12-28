@@ -24,6 +24,28 @@ Turkish captions with English subtitles · [Download in 1080p](docs/tanitim.mp4)
 | **Manual takeover** | The RC transmitter always has priority. When control is handed back, it asks where to go next. |
 | **Logging** | Video, geotagged photos, HTML report, KML track for Google Earth, CSV. |
 
+## Next stage: the airframe
+
+![Airframe design](docs/govde.png)
+
+The software works in simulation; the next goal is to fly it in an airframe of its own. Four propellers do all the lifting. The wings and V-tail are part of the shape and add no lift.
+
+![Dimensions](docs/govde-olculer.png)
+
+| | |
+|---|---|
+| **Wingspan** | 1 m, removable outer wings |
+| **Body** | 25 3D-printed parts (PETG) over carbon tubes |
+| **Propulsion** | 4 × 3508 700KV motors, 12-inch propellers |
+| **Flight controller** | Pixhawk 6C, ArduCopter |
+| **Calculated weight** | about 2.8 kg |
+
+![Parts](docs/govde-parcalar.png)
+
+> Images are from the 3D model, dimensions in mm. The airframe has not been built yet; the weight is calculated, not measured.
+
+**Roadmap:** test prints of a motor mount and a leg → stronger motor fixing and cable routing → bench test without propellers → first flight without the outer wings.
+
 ## Architecture
 
 ![Architecture (labels in Turkish)](docs/mimari.png)
